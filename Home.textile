@@ -1,6 +1,6 @@
 Welcome to the clockinclockout-rest wiki!
 
-This wiki is intended to hold samples for all availables CLKIO RESTful services.
+This wiki is intended to hold samples for every CLKIO RESTful service exposed and for each one, a short related description.
 
 1. "/users":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/UserBinding
 2. "/emails":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/EmailBinding
