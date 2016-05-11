@@ -1,0 +1,14 @@
+*Performing email address confirmation*
+
+The *'confirmationCode'* received by email has to be provided as part of the URI, and the email address as body content.
+
+<pre>
+POST http://rest.clkio.com/emails/confirmations/$2a$10$J0/q0QE4tcCVS4LIzxkthuusDE.JJeZgnZINb0EJEB/YRUQnPVpf. HTTP/1.1
+Content-Type: application/json
+Accept: application/xml
+Host: rest.clkio.com
+
+{
+	"emailAddress":"myemail@email.com"
+}
+</pre>
