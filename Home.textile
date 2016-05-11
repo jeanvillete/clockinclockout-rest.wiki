@@ -9,7 +9,7 @@ This wiki is intended to hold samples for every CLKIO RESTful service exposed an
 5. "/adjustings":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/AdjustingBinding
 6. "/manualentering":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/ManualEnteringReasonBinding
 7. "/timecard":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/TimeCardBinding
-8. "/password":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/ResetPasswordBinding
+8. "rest.password":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.password [request password, confirm request, do reset password]
 
 ***
 
