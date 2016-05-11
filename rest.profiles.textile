@@ -1,0 +1,84 @@
+*Listing profiles*
+
+Retrieves the available list of profiles for the logged user.
+
+*Note:* This service is for logged users, so *clkioLoginCode* has to be properly provided.
+
+<pre>
+GET http://rest.clkio.com/profiles HTTP/1.1
+Accept: application/json
+clkioLoginCode: $2a$10$GqsvQe6593txGCL3Y2AxHuxG.1Sq10OTGF3v5zT2dT27911CNOT7i
+Host: rest.clkio.com
+</pre>
+
+***
+
+*Inserting a new profile record*
+
+*Note:* This service is for logged users, so *clkioLoginCode* has to be properly provided.
+
+<pre>
+POST http://rest.clkio.com/profiles HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+clkioLoginCode: $2a$10$GqsvQe6593txGCL3Y2AxHuxG.1Sq10OTGF3v5zT2dT27911CNOT7i
+Host: rest.clkio.com
+
+{
+	"description" : "my new profile",
+	"hoursFormat" : "H:mm",
+	"dateFormat" : "yyyy-MM-dd",
+	"expectedSunday" : "00:00",
+	"expectedMonday" : "08:00",
+	"expectedTuesday" : "08:00",
+	"expectedWednesday" : "08:00",
+	"expectedThursday" : "08:00",
+	"expectedFriday" : "08:00",
+	"expectedSaturday" : "08:00"
+}
+</pre>
+
+***
+
+*Updating a profile record*
+
+It has only to be noted that the proper *id* value for the updated record is provided on the URI.
+
+*Note:* This service is for logged users, so *clkioLoginCode* has to be properly provided.
+
+<pre>
+PUT http://rest.clkio.com/profiles/59 HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+clkioLoginCode: $2a$10$GqsvQe6593txGCL3Y2AxHuxG.1Sq10OTGF3v5zT2dT27911CNOT7i
+Host: rest.clkio.com
+
+{
+	"description" : "updating profile record",
+	"hoursFormat" : "H:mm",
+	"dateFormat" : "yyyy-MM-dd",
+	"expectedSunday" : "00:00",
+	"expectedMonday" : "08:00",
+	"expectedTuesday" : "08:00",
+	"expectedWednesday" : "08:00",
+	"expectedThursday" : "08:00",
+	"expectedFriday" : "08:00",
+	"expectedSaturday" : "00:00"
+}
+</pre>
+
+***
+
+*Deleting a profile record*
+
+It has only to be noted that the proper *id* value for the deleted record is provided on the URI.
+
+*Note:* This service is for logged users, so *clkioLoginCode* has to be properly provided.
+
+<pre>
+DELETE http://rest.clkio.com/profiles/59 HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+clkioLoginCode: $2a$10$GqsvQe6593txGCL3Y2AxHuxG.1Sq10OTGF3v5zT2dT27911CNOT7i
+Host: rest.clkio.com
+</pre>
