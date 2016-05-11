@@ -4,7 +4,7 @@ This wiki is intended to hold samples for every CLKIO RESTful service exposed an
 
 1. "rest.users":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.users [insert]
 2. "rest.emails":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.emails [confirm, list, insert, setAsPrimary, delete]
-3. "/login":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/LoginBinding
+3. "rest.login":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.login [login, logout]
 4. "/profiles":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/ProfileBinding
 5. "/adjustings":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/AdjustingBinding
 6. "/manualentering":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/ManualEnteringReasonBinding
@@ -15,7 +15,8 @@ This wiki is intended to hold samples for every CLKIO RESTful service exposed an
 
 *Notes;*
 * Header 'Accept' is always mandatory, and for it can be provided 'application/xml' and/or 'application/json'.
-* Content-Type is mandatory for verbs *POST* and *PUT*, and for it can be provided 'application/xml' and/or 'application/json', and of course, it has to be provided the corresponding body content in a proper format.
+* Header 'Content-Type' is mandatory for verbs *POST* and *PUT*, and for it can be provided 'application/xml' and/or 'application/json', and of course, it has to be provided the corresponding body content in a proper format.
+* Header 'clkioLoginCode'; Some requests are allowed only for logged users, for those, the *clkioLoginCode* has to be properly provided with value retrieved on the "rest.login":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.login operation.
 
 ***
 
