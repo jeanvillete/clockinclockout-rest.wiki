@@ -2,8 +2,8 @@ Welcome to the clockinclockout-rest wiki!
 
 This wiki is intended to hold samples for every CLKIO RESTful service exposed and for each one its corresponding brief description.
 
-1. "rest.users":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.users
-2. "/emails":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/EmailBinding
+1. "rest.users":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.users [insert]
+2. "rest.emails":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.emails [confirm, list, insert, setAsPrimary, delete]
 3. "/login":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/LoginBinding
 4. "/profiles":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/ProfileBinding
 5. "/adjustings":https://github.com/jeanvillete/clockinclockout-jaxws/wiki/AdjustingBinding
