@@ -2,6 +2,8 @@
 
 The *'confirmationCode'* received by email has to be provided as part of the URI, and the email address as body content.
 
+This operation is intended to support a request for recording a new user but also for recording a new email address for an already existing user, meaning a user might have more than one email address recorded on the site.
+
 <pre>
 POST http://rest.clkio.com/emails/confirmations/$2a$10$J0/q0QE4tcCVS4LIzxkthuusDE.JJeZgnZINb0EJEB/YRUQnPVpf. HTTP/1.1
 Content-Type: application/json
@@ -11,4 +13,19 @@ Host: rest.clkio.com
 {
 	"emailAddress":"myemail@email.com"
 }
+</pre>
+
+***
+
+*Listing emails*
+
+It is supposed to show a list of email addresses recorded for the current logged user.
+
+*Note:* This service is for logged users, so *clkioLoginCode* has to be properly provided.
+
+<pre>
+GET http://rest.clkio.com/emails HTTP/1.1
+Accept: application/json
+clkioLoginCode: $2a$10$GqsvQe6593txGCL3Y2AxHuxG.1Sq10OTGF3v5zT2dT27911CNOT7i
+Host: rest.clkio.com
 </pre>
