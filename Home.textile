@@ -16,7 +16,7 @@ This wiki is intended to hold samples for every CLKIO RESTful service exposed an
 *Notes;*
 * Header 'Accept' is always mandatory, and for it can be provided 'application/xml' and/or 'application/json'.
 * Header 'Content-Type' is mandatory for verbs *POST* and *PUT*, and for it can be provided 'application/xml' and/or 'application/json', and of course, it has to be provided the corresponding body content in a proper format.
-* Header 'clkioLoginCode'; Some requests are allowed only for logged users, for those, the *clkioLoginCode* has to be properly provided with value retrieved on the "rest.login":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.login operation.
+* Header 'clkioLoginCode'; Some requests are allowed only for logged users, for these, the header *clkioLoginCode* has to be properly provided with value retrieved on the "rest.login":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.login operation.
 
 ***
 
