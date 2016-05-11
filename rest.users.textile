@@ -1,0 +1,14 @@
+*Requesting for inserting a new user.*
+
+It's gona process the request in order to ensure the email address really belongs to whom claims it, an email with a 'confirmation code' will be sent to the provided email address.
+<pre>
+POST http://rest.clkio.com/users HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+Host: rest.clkio.com
+
+{
+	"email":"myemail@email.com",
+	"password":"mypassword"
+}
+</pre>
