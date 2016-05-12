@@ -3,15 +3,33 @@
 If the email address along the password match on the request processing, an arbitrary code is gona be received on the response, the for some required requests, this code has to provided as a header key 'clkioLoginCode'.
 
 <pre>
-POST http://rest.clkio.com/login HTTP/1.1
-Content-Type: application/json
+GET http://rest.clkio.com/login HTTP/1.1
 Accept: application/json
 Host: rest.clkio.com
+Authorization: Basic bXllbWFpbEBlbWFpbC5jb206bXlwYXNzd29yZA==
+</pre>
 
-{
-	"email":"myemail@email.com",
-	"password":"mypassword"
-}
+The response has to be like below for success;
+
+<pre>
+HTTP/1.1 200 OK
+Date: Thu, 12 May 2016 14:36:09 GMT
+Server: Apache-Coyote/1.1
+Content-Type: application/json;charset=ISO-8859-1
+Content-Length: 86
+
+{"message":null,"code":"$2a$10$zDJq7Oxjedb2xXidqbF1s.7fHnjYbZ2OcCX0dbGQYq3dU1Ibm.g7C"}
+</pre>
+
+... and as the following for errors;
+
+<pre>
+HTTP/1.1 401 Unauthorized
+Date: Thu, 12 May 2016 14:37:08 GMT
+WWW-Authenticate: Basic realm="required proper user and password"
+Content-Type: application/json;charset=ISO-8859-1
+
+{"message":"[clkiows] Email address and/or password not found or they do not match."}
 </pre>
 
 ***
@@ -23,8 +41,7 @@ It is auto suggestive, so it invalidates the 'clkioLoginCode' received earlier o
 *Note:* This service is for logged users, so *clkioLoginCode* has to be properly provided.
 
 <pre>
-DELETE http://rest.clkio.com/login HTTP/1.1
-Content-Type: application/json
+GET http://rest.clkio.com/clkio-rest/logout HTTP/1.1
 Accept: application/json
 clkioLoginCode: $2a$10$mwyKcKsBvr646FlicC824.nZwC.WwV8qpGv8q.wg2PYGYtQ4jd9g6
 Host: rest.clkio.com
