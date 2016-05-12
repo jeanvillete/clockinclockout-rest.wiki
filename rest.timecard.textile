@@ -1,0 +1,49 @@
+*timecard* is a resource for one of the most important domain information on the application.
+
+It contains a whole timecard for a given month.
+
+*Notes:*
+- The 'timecard' resource is immediately under *./profiles/.* resource, so note the required *profileId* supplied.
+- All of the exposed services below regarding *./timecard/.* are for logged users, so *clkioLoginCode* has to be properly provided.
+
+***
+
+*Get time card for the current month* (since the begin until the current month)
+
+For the current month, providing a month is optional once it is implicit.
+
+<pre>
+GET http://rest.clkio.com/profiles/59/timecard HTTP/1.1
+Accept: application/json
+clkioLoginCode: $2a$10$GqsvQe6593txGCL3Y2AxHuxG.1Sq10OTGF3v5zT2dT27911CNOT7i
+Host: rest.clkio.com
+</pre>
+
+***
+
+*Get time card for a given month* (since the begin until the given month)
+
+Notice the month provided on the URI.
+
+<pre>
+GET http://rest.clkio.com/profiles/59/timecard/2016-04 HTTP/1.1
+Accept: application/xml
+clkioLoginCode: $2a$10$GqsvQe6593txGCL3Y2AxHuxG.1Sq10OTGF3v5zT2dT27911CNOT7i
+Host: rest.clkio.com
+</pre>
+
+***
+
+*Punching the clock* (autosuggestion)
+
+<pre>
+POST http://rest.clkio.com/profiles/59/timecard HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+clkioLoginCode: $2a$10$GqsvQe6593txGCL3Y2AxHuxG.1Sq10OTGF3v5zT2dT27911CNOT7i
+Host: rest.clkio.com
+
+{
+	"timestamp":"2016-05-10 18:06"
+}
+</pre>
