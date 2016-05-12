@@ -1,5 +1,9 @@
 *Performing login operation*
 
+This service accepts requests as GET since the ideia is something like, "get clkioLoginCode", and the proper "username and password" have to be provided following the "Basic Access Authentication":https://en.wikipedia.org/wiki/Basic_access_authentication https://en.wikipedia.org/wiki/Basic_access_authentication widely used and as part of the HTTP protocol.
+
+*Notice that;* the value "myemail@email.com:mypassword" based on 64 equals "bXllbWFpbEBlbWFpbC5jb206bXlwYXNzd29yZA=="
+
 If the email address along the password match on the request processing, an arbitrary code is gona be received on the response, the for some required requests, this code has to provided as a header key 'clkioLoginCode'.
 
 <pre>
