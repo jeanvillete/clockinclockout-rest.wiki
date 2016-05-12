@@ -4,7 +4,8 @@ This wiki is intended to hold samples for every CLKIO RESTful service exposed an
 
 # "rest.users":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.users [insert]
 # "rest.emails":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.emails [confirm, list, insert, set as primary, delete]
-# "rest.login":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.login [login, logout]
+# "rest.login":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.login [login]
+# "rest.logout":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.logout [logout]
 # "rest.profiles":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.profiles [list, insert, update, delete]
 # "rest.adjustings":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.adjustings [list, insert, update, delete]
 # "rest.reasons":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.reasons [list, insert, update, delete]
