@@ -2,14 +2,19 @@ Welcome to the clockinclockout-rest wiki!
 
 This wiki is intended to hold samples for every CLKIO RESTful service exposed and for each one its corresponding brief description.
 
-1. "rest.users":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.users [insert]
-2. "rest.emails":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.emails [confirm, list, insert, set as primary, delete]
-3. "rest.login":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.login [login, logout]
-4. "rest.profiles":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.profiles [list, insert, update, delete]
-5. "rest.adjustings":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.adjustings [list, insert, update, delete]
-6. "rest.reasons":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.reasons [list, insert, update, delete]
-7. "rest.timecard":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.timecard [get timecard, get timecard based on a month, punch clock]
-8. "rest.password":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.password [request password, confirm request, do reset password]
+# "rest.users":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.users [insert]
+# "rest.emails":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.emails [confirm, list, insert, set as primary, delete]
+# "rest.login":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.login [login, logout]
+# "rest.profiles":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.profiles [list, insert, update, delete]
+# "rest.adjustings":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.adjustings [list, insert, update, delete]
+# "rest.reasons":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.reasons [list, insert, update, delete]
+# "rest.timecard":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.timecard [get timecard, get timecard based on a month, punch clock]
+# "rest.totaltime":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.totaltime [get total time, get total time based on a month]
+# "rest.clockinclockout":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.clockinclockout [insert, update, delete]
+# "rest.manualentering":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.manualentering [insert, update, delete]
+# "rest.notes":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.notes [set notes for a given day]
+# "rest.expectedhours":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.expectedhours [set expected hours for a given day]
+# "rest.password":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.password [request password, confirm request, do reset password]
 
 ***
 
