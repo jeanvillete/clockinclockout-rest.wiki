@@ -1,0 +1,20 @@
+*Set notes*
+
+The application doesn't provide any treatment for holydays or events that is not part of a normal routine.
+
+* For normal routines, the specific dates has to be configured on the "rest.profile":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.profiles service.
+
+So for dates like these, we can change the expected hours, in order to be properly figured out on the "rest.timecard":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.timecard service.
+
+<pre>
+PUT http://rest.clkio.com/profiles/63/timecard/expectedhours HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+clkioLoginCode: $2a$10$xo8C6tZpJH4YqjFifZqeYe/eyA/oRM9mPyWb6QANAYiLYy96EU4Im
+Host: rest.clkio.com
+
+{
+	"date" : "15/05/2016",
+	"expectedHours" : "00:00"
+}
+</pre>
