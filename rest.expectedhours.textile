@@ -1,6 +1,6 @@
 *Set expected hours*
 
-The application doesn't provide any treatment for holydays or events that is not part of a normal routine.
+The application doesn't provide any treatment for holydays or events that are not part of a normal routine.
 
 * For normal routines, the specific dates has to be configured on the "rest.profile":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.profiles service.
 
