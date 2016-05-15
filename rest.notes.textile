@@ -1,0 +1,16 @@
+*Set notes*
+
+Providing relavant notes for a specific date.
+
+<pre>
+PUT http://rest.clkio.com/profiles/63/timecard/notes HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+clkioLoginCode: $2a$10$xo8C6tZpJH4YqjFifZqeYe/eyA/oRM9mPyWb6QANAYiLYy96EU4Im
+Host: rest.clkio.com
+
+{
+	"date" : "2016-05-31",
+	"text" : "some relevant note for this date"
+}
+</pre>
