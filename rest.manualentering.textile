@@ -1,0 +1,59 @@
+*manualentering* rest service is the CRUD (actually there's no corresponding Read service) for records containing descriptions for events where it was not possible provide clockin and clockout on the "rest.timecard":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.timecard service.
+
+For it has to be provided an already recorded "reason", the time interval to be figured out on the "rest.timecard":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.timecard service alongside the date to be updated.
+
+***
+
+*Insert manualentering*
+
+<pre>
+POST http://rest.clkio.com/profiles/63/timecard/manualentering HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+clkioLoginCode: $2a$10$xo8C6tZpJH4YqjFifZqeYe/eyA/oRM9mPyWb6QANAYiLYy96EU4Im
+Host: rest.clkio.com
+
+{
+  "timeInterval" : "08:00",
+  "reason" : {
+    "id" : "10"
+  },
+  "day" : {
+    "date" : "16/05/2016"
+  }
+}
+</pre>
+
+***
+
+*Update manualentering*
+
+<pre>
+PUT http://rest.clkio.com/profiles/63/timecard/manualentering/3 HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+clkioLoginCode: $2a$10$xo8C6tZpJH4YqjFifZqeYe/eyA/oRM9mPyWb6QANAYiLYy96EU4Im
+Host: rest.clkio.com
+
+{
+  "timeInterval" : "4:00",
+  "reason" : {
+    "id" : 11
+  },
+  "day" : {
+    "date" : "2016-05-31"
+  }
+}
+</pre>
+
+***
+
+*Delete clockinclockout*
+
+<pre>
+DELETE http://rest.clkio.com/profiles/63/timecard/manualentering/3 HTTP/1.1
+Content-Type: application/json
+Accept: application/json
+clkioLoginCode: $2a$10$xo8C6tZpJH4YqjFifZqeYe/eyA/oRM9mPyWb6QANAYiLYy96EU4Im
+Host: rest.clkio.com
+</pre>
