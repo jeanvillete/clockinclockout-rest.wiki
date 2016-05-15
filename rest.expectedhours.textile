@@ -1,4 +1,4 @@
-*Set notes*
+*Set expected hours*
 
 The application doesn't provide any treatment for holydays or events that is not part of a normal routine.
 
