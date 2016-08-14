@@ -10,7 +10,6 @@ This wiki is intended to hold samples for every CLKIO RESTful service exposed an
 # "rest.adjustings":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.adjustings [list, insert, update, delete]
 # "rest.reasons":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.reasons [list, insert, update, delete]
 # "rest.timecard":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.timecard [get timecard, get timecard based on a month, punch clock]
-# "rest.totaltime":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.totaltime [get total time, get total time based on a month]
 # "rest.clockinclockout":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.clockinclockout [insert, update, delete]
 # "rest.manualentering":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.manualentering [insert, update, delete]
 # "rest.notes":https://github.com/jeanvillete/clockinclockout-rest/wiki/rest.notes [set notes for a given day]
