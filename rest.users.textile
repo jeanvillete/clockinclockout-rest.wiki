@@ -13,3 +13,5 @@ Host: rest.clkio.com
 	"password":"mypassword"
 }
 </pre>
+
+The success response for this request is a Created (201) HTTP status response with no content, I mean, intentionally no id for the created resource is returned, since it is not public managed in a CRUD manner.
